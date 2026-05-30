@@ -1,0 +1,4012 @@
+{
+  "Migraines": [
+    {
+      "pattern": "Liver Yang Rising",
+      "points": [
+        {"code": "GB20", "name": "Fengchi", "action": "Subdue Liver Yang"},
+        {"code": "GB8", "name": "Shuaigu", "action": "Headache point"},
+        {"code": "LI4", "name": "Hegui", "action": "Pain relief"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Blood Deficiency",
+      "points": [
+        {"code": "BL18", "name": "Ganshu", "action": "Liver Blood"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Essence"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Insomnia": [
+    {
+      "pattern": "Heart Deficiency",
+      "points": [
+        {"code": "HT7", "name": "Shenmen", "action": "Calm the Mind"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm Spirit"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Hypertension": [
+    {
+      "pattern": "Liver Yang Rising",
+      "points": [
+        {"code": "GB20", "name": "Fengchi", "action": "Subdue Liver Yang, Lower BP"},
+        {"code": "LR3", "name": "Taichong", "action": "Pacify Liver, Lower BP"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Sinews"},
+        {"code": "SJ5", "name": "Waiguan", "action": "Clear Heat"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Liver Kidney Yin Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+        {"code": "BL18", "name": "Ganshu", "action": "Nourish Liver Yin"},
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Yin"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Phlegm-Dampness Obstruction",
+      "points": [
+        {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm Heart"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Resolve Phlegm"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Hypotension": [
+    {
+      "pattern": "Qi and Blood Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi, Raise BP"},
+        {"code": "CV6", "name": "Qihai", "action": "Nourish Qi"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"},
+        {"code": "BL20", "name": "Pishu", "action": "Strengthen Spleen"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Spleen Yang Deficiency",
+      "points": [
+        {"code": "BL21", "name": "Weishu", "action": "Warm Spleen Yang"},
+        {"code": "GV4", "name": "Mingmen", "action": "Warm Kidney Yang"},
+        {"code": "CV8", "name": "Shenque", "action": "Warm Yang"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Heart Palpitations": [
+    {
+      "pattern": "Heart Blood Deficiency",
+      "points": [
+        {"code": "HT7", "name": "Shenmen", "action": "Calm the Mind"},
+        {"code": "PC6", "name": "Neiguan", "action": "Regulate Heart"},
+        {"code": "BL15", "name": "Xinshu", "action": "Heart Shu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Heart Qi Deficiency",
+      "points": [
+        {"code": "HT5", "name": "Tongli", "action": "Benefit Heart Qi"},
+        {"code": "CV17", "name": "Danzhong", "action": "Regulate Heart Qi"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Heart Fire",
+      "points": [
+        {"code": "HT8", "name": "Shaofu", "action": "Clear Heart Fire"},
+        {"code": "PC7", "name": "Daling", "action": "Clear Heat"},
+        {"code": "LI4", "name": "Hegu", "action": "Clear Fire"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Arrhythmia": [
+    {
+      "pattern": "Heart Qi Deficiency",
+      "points": [
+        {"code": "HT7", "name": "Shenmen", "action": "Calm Heart"},
+        {"code": "PC6", "name": "Neiguan", "action": "Regulate Rhythm"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Heart Blood Stasis",
+      "points": [
+        {"code": "PC6", "name": "Neiguan", "action": "Invigorate Blood"},
+        {"code": "BL15", "name": "Xinshu", "action": "Heart Shu"},
+        {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Phlegm Confusing Orifice",
+      "points": [
+        {"code": "PC5", "name": "Jianshi", "action": "Open Orifice"},
+        {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+        {"code": "GV20", "name": "Baihui", "action": "Clear Mind"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Angina Pectoris": [
+    {
+      "pattern": "Heart Blood Stasis",
+      "points": [
+        {"code": "PC6", "name": "Neiguan", "action": "Chest Pain Key Point"},
+        {"code": "BL15", "name": "Xinshu", "action": "Heart Shu"},
+        {"code": "CV17", "name": "Danzhong", "action": "Chest Mu"},
+        {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Cold Congealing",
+      "points": [
+        {"code": "HT7", "name": "Shenmen", "action": "Warm Heart"},
+        {"code": "PC6", "name": "Neiguan", "action": "Warm Channel"},
+        {"code": "CV14", "name": "Juque", "action": "Warm Heart"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Heart Qi Stagnation",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+        {"code": "PC6", "name": "Neiguan", "action": "Regulate Qi"},
+        {"code": "HT1", "name": "Jiquan", "action": "Chest Channel"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Coronary Artery Disease": [
+    {
+      "pattern": "Heart Blood Stasis",
+      "points": [
+        {"code": "PC6", "name": "Neiguan", "action": "Open Arteries"},
+        {"code": "BL15", "name": "Xinshu", "action": "Heart Shu"},
+        {"code": "SP10", "name": "Xuehai", "action": "Move Blood"},
+        {"code": "CV17", "name": "Danzhong", "action": "Chest Point"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Heart Kidney Yin Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+        {"code": "HT7", "name": "Shenmen", "action": "Calm Heart"},
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidney"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Yin"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Myocardial Infarction": [
+    {
+      "pattern": "Heart Blood Stasis",
+      "points": [
+        {"code": "PC6", "name": "Neiguan", "action": "Emergency Point"},
+        {"code": "CV17", "name": "Danzhong", "action": "Rescue Heart"},
+        {"code": "BL15", "name": "Xinshu", "action": "Heart Shu"},
+        {"code": "HT1", "name": "Jiquan", "action": "Chest Circulation"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Yang Collapse",
+      "points": [
+        {"code": "GV4", "name": "Mingmen", "action": "Resuscitate Yang"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Origin Qi"},
+        {"code": "CV4", "name": "Guanyuan", "action": "Nourish Origin"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Cardiomyopathy": [
+    {
+      "pattern": "Heart Qi Deficiency",
+      "points": [
+        {"code": "HT7", "name": "Shenmen", "action": "Strengthen Qi"},
+        {"code": "PC6", "name": "Neiguan", "action": "Regulate Heart"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "CV14", "name": "Juque", "action": "Heart Mu"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Heart Yang Deficiency",
+      "points": [
+        {"code": "BL15", "name": "Xinshu", "action": "Warm Heart Yang"},
+        {"code": "GV4", "name": "Mingmen", "action": "Warm Kidney Yang"},
+        {"code": "CV17", "name": "Danzhong", "action": "Warm Chest"},
+        {"code": "CV6", "name": "Qihai", "action": "Nourish Qi"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Blood Stagnation",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+        {"code": "PC6", "name": "Neiguan", "action": "Move Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Blood Shu"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Heart Valve Disease": [
+    {
+      "pattern": "Heart Blood Deficiency",
+      "points": [
+        {"code": "HT7", "name": "Shenmen", "action": "Nourish Heart"},
+        {"code": "BL15", "name": "Xinshu", "action": "Heart Shu"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm Spirit"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Heart Qi Stagnation",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+        {"code": "PC6", "name": "Neiguan", "action": "Regulate Qi"},
+        {"code": "HT1", "name": "Jiquan", "action": "Chest Channel"},
+        {"code": "CV17", "name": "Danzhong", "action": "Heart Mu"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Mitral Valve Prolapse": [
+    {
+      "pattern": "Heart Qi Deficiency",
+      "points": [
+        {"code": "HT7", "name": "Shenmen", "action": "Calm Heart, Strengthen Qi"},
+        {"code": "PC6", "name": "Neiguan", "action": "Regulate Heart Qi"},
+        {"code": "CV14", "name": "Juque", "action": "Heart Front Mu"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Heart Blood Deficiency",
+      "points": [
+        {"code": "BL15", "name": "Xinshu", "action": "Heart Shu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"},
+        {"code": "HT7", "name": "Shenmen", "action": "Calm Mind"},
+        {"code": "SP10", "name": "Xuehai", "action": "Blood Point"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Aortic Aneurysm": [
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "PC6", "name": "Neiguan", "action": "Invigorate Blood"},
+        {"code": "SP10", "name": "Xuehai", "action": "Move Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Blood Shu"},
+        {"code": "LR3", "name": "Taichong", "action": "Move Liver Qi"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Liver Qi Stagnation",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Sooth Qi"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Sinews"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm Heart"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Congestive Heart Failure": [
+    {
+      "pattern": "Heart Kidney Qi Deficiency",
+      "points": [
+        {"code": "HT7", "name": "Shenmen", "action": "Calm Heart"},
+        {"code": "PC6", "name": "Neiguan", "action": "Regulate Heart"},
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidney"},
+        {"code": "CV6", "name": "Qihai", "action": "Strengthen Qi"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Qi Deficiency Water Retention",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "CV9", "name": "Shuifen", "action": "Drain Water"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm Heart"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Peripheral Artery Disease": [
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+        {"code": "PC6", "name": "Neiguan", "action": "Improve Circulation"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi to Move Blood"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Lower Back Pain": [
+    {
+      "pattern": "Kidney Deficiency",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "BL40", "name": "Weizhong", "action": "Back Pain"},
+        {"code": "GV4", "name": "Mingmen", "action": "Mingmen"},
+        {"code": "KI3", "name": "Taixi", "action": "Kidney Yuan"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Damp-Cold",
+      "points": [
+        {"code": "BL20", "name": "Pishu", "action": "Strengthen Spleen"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "ST40", "name": "Fenglong", "action": "Resolve Damp"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Neck Pain": [
+    {
+      "pattern": "Wind-Cold Invasion",
+      "points": [
+        {"code": "GB20", "name": "Fengchi", "action": "Expel Wind"},
+        {"code": "GB21", "name": "Jianjing", "action": "Neck Point"},
+        {"code": "SI3", "name": "Xiaozhou", "action": "Neck Channel"},
+        {"code": "LI4", "name": "Hegu", "action": "Open Channel"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Liver Qi Stagnation",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Move Liver Qi"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "GB20", "name": "Fengchi", "action": "Expel Wind"},
+        {"code": "SI3", "name": "Xiaozhou", "action": "Neck Point"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Blood Deficiency",
+      "points": [
+        {"code": "BL18", "name": "Ganshu", "action": "Nourish Blood"},
+        {"code": "BL20", "name": "Pishu", "action": "Strengthen Spleen"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "GB20", "name": "Fengchi", "action": "Strengthen Neck"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Frozen Shoulder": [
+    {
+      "pattern": "Wind-Cold-Damp",
+      "points": [
+        {"code": "GB21", "name": "Jianjing", "action": "Shoulder Point"},
+        {"code": "LI15", "name": "Jianyu", "action": "Shoulder Mu"},
+        {"code": "SI3", "name": "Xiaozhou", "action": "Shoulder Channel"},
+        {"code": "LI4", "name": "Hegu", "action": "Open Channel"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "BL15", "name": "Xinshu", "action": "Heart Shu"},
+        {"code": "PC6", "name": "Neiguan", "action": "Move Blood"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Tennis Elbow": [
+    {
+      "pattern": "Wind-Cold Invasion",
+      "points": [
+        {"code": "LI4", "name": "Hegu", "action": "Open Channel"},
+        {"code": "LI11", "name": "Quchi", "action": "Dispel Cold"},
+        {"code": "LI10", "name": "Shousanli", "action": "Arm Point"},
+        {"code": "SJ5", "name": "Waiguan", "action": "Relieve Exterior"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "LI10", "name": "Shousanli", "action": "Arm Qi"},
+        {"code": "LI11", "name": "Quchi", "action": "Move Blood"},
+        {"code": "SP10", "name": "Xuehai", "action": "Blood Point"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Carpal Tunnel Syndrome": [
+    {
+      "pattern": "Wind-Cold-Damp",
+      "points": [
+        {"code": "LI4", "name": "Hegu", "action": "Open Channel"},
+        {"code": "SJ5", "name": "Waiguan", "action": "Wrist Point"},
+        {"code": "PC6", "name": "Neiguan", "action": "Wrist Channel"},
+        {"code": "SI3", "name": "Xiaozhou", "action": "Wrist Point"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Move Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Blood Moving"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Hip Pain": [
+    {
+      "pattern": "Kidney Deficiency",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "GB30", "name": "Huantiao", "action": "Hip Channel"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Hip Point"},
+        {"code": "BL40", "name": "Weizhong", "action": "Invigorate Blood"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "GB30", "name": "Huantiao", "action": "Hip Major Point"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Hip Channel"},
+        {"code": "BL40", "name": "Weizhong", "action": "Blood Moving"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Knee Pain": [
+    {
+      "pattern": "Kidney Deficiency",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "KI3", "name": "Taixi", "action": "Kidney Yuan"},
+        {"code": "ST35", "name": "Dubi", "action": "Knee Point"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Cold-Damp",
+      "points": [
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Damp"},
+        {"code": "ST40", "name": "Fenglong", "action": "Resolve Damp"},
+        {"code": "ST35", "name": "Dubi", "action": "Knee Point"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Move Blood"},
+        {"code": "ST35", "name": "Dubi", "action": "Knee Local"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Move Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Blood Shu"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Ankle Pain": [
+    {
+      "pattern": "Wind-Cold-Damp",
+      "points": [
+        {"code": "GB20", "name": "Fengchi", "action": "Expel Wind"},
+        {"code": "KI3", "name": "Taixi", "action": "Ankle Point"},
+        {"code": "BL60", "name": "Kunlun", "action": "Ankle Channel"},
+        {"code": "ST40", "name": "Fenglong", "action": "Resolve Damp"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Move Blood"},
+        {"code": "BL62", "name": "Shenmai", "action": "Ankle Point"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Arthritis": [
+    {
+      "pattern": "Bi Syndrome (Cold)",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi, Dispel Cold"},
+        {"code": "LI11", "name": "Quchi", "action": "Dispel Cold"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Sinews"},
+        {"code": "BL60", "name": "Kunlun", "action": "Relieve Pain"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Bi Syndrome (Heat)",
+      "points": [
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Clear Heat"},
+        {"code": "LI4", "name": "Hegu", "action": "Move Qi"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "BL17", "name": "Geshu", "action": "Clear Heat"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Kidney Deficiency",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+        {"code": "GV4", "name": "Mingmen", "action": "Strengthen Origin"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Rheumatoid Arthritis": [
+    {
+      "pattern": "Damp-Heat Bi",
+      "points": [
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+        {"code": "LI11", "name": "Quchi", "action": "Clear Heat"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Qi and Blood Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"},
+        {"code": "BL20", "name": "Pishu", "action": "Strengthen Spleen"},
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidney"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Osteoarthritis": [
+    {
+      "pattern": "Kidney Deficiency with Bi",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Blood Moving"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Move Blood"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Back Pain": [
+    {
+      "pattern": "Kidney Deficiency",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+        {"code": "BL40", "name": "Weizhong", "action": "Relieve Back Pain"},
+        {"code": "GV4", "name": "Mingmen", "action": "Strengthen Kidneys"},
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Cold Stagnation",
+      "points": [
+        {"code": "BL10", "name": "Tianzhu", "action": "Remove Cold"},
+        {"code": "BL60", "name": "Kunlun", "action": "Relieve Pain"},
+        {"code": "GB30", "name": "Huantiao", "action": "Hip/Back Channel"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+        {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+        {"code": "BL40", "name": "Weizhong", "action": "Back Pain"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Sciatica": [
+    {
+      "pattern": "Liver/Kidney Deficiency",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+        {"code": "BL40", "name": "Weizhong", "action": "Sciatica Point"},
+        {"code": "GB30", "name": "Huantiao", "action": "Hip Point"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Gallbladder Damp-Heat",
+      "points": [
+        {"code": "GB34", "name": "Yanglingquan", "action": "Drain Dampness"},
+        {"code": "BL34", "name": "Weiyang", "action": "Clear Damp Heat"},
+        {"code": "GB20", "name": "Fengchi", "action": "Head/Back Pain"},
+        {"code": "GB40", "name": "Quxia", "action": "Clear Damp"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Fibromyalgia": [
+    {
+      "pattern": "Qi and Blood Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"},
+        {"code": "BL20", "name": "Pishu", "action": "Strengthen Spleen"},
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidney"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Liver Qi Stagnation",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Sooth Liver"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm Spirit"},
+        {"code": "HT7", "name": "Shenmen", "action": "Calm Mind"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Spleen/Kidney Deficiency",
+      "points": [
+        {"code": "BL20", "name": "Pishu", "action": "Strengthen Spleen"},
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidney"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize Spleen/Kidney"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Muscle Strain": [
+    {
+      "pattern": "Local Qi Stagnation",
+      "points": [
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "SP10", "name": "Xuehai", "action": "Move Blood"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "LI4", "name": "Hegu", "action": "Move Qi"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+        {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Muscle Spasm": [
+    {
+      "pattern": "Liver Blood Deficiency",
+      "points": [
+        {"code": "BL18", "name": "Ganshu", "action": "Nourish Liver"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"},
+        {"code": "LR3", "name": "Taichong", "action": "Sooth Muscles"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Cold Congealing",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Dispel Cold"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Warm Channels"},
+        {"code": "CV8", "name": "Shenque", "action": "Warm Yang"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Muscle Cramps": [
+    {
+      "pattern": "Liver Blood Deficiency",
+      "points": [
+        {"code": "BL18", "name": "Ganshu", "action": "Nourish Liver"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Spleen Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize Spleen"},
+        {"code": "BL20", "name": "Pishu", "action": "Strengthen Spleen"},
+        {"code": "SP3", "name": "Taibai", "action": "Spleen Yuan Point"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Myofascial Pain Syndrome": [
+    {
+      "pattern": "Qi and Blood Stagnation",
+      "points": [
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "SP10", "name": "Xuehai", "action": "Move Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+        {"code": "LR3", "name": "Taichong", "action": "Move Qi"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Spleen Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"},
+        {"code": "BL20", "name": "Pishu", "action": "Strengthen Spleen"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Delayed Onset Muscle Soreness": [
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Move Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Blood Moving"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "CV6", "name": "Qihai", "action": "Nourish Qi"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Tendonitis": [
+    {
+      "pattern": "Damp-Heat",
+      "points": [
+        {"code": "GB34", "name": "Yanglingquan", "action": "Clear Heat, Relax Tendons"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "LI11", "name": "Quchi", "action": "Clear Heat"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Bursitis": [
+    {
+      "pattern": "Damp-Heat",
+      "points": [
+        {"code": "GB34", "name": "Yanglingquan", "action": "Clear Damp-Heat"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "LI11", "name": "Quchi", "action": "Clear Heat"},
+        {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Cold-Damp",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Dispel Cold"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Warm Channels"},
+        {"code": "CV8", "name": "Shenque", "action": "Warm Yang"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Chronic Kidney Disease": [
+    {
+      "pattern": "Kidney Qi Deficiency",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Essence"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"},
+        {"code": "GV4", "name": "Mingmen", "action": "Strengthen Origin"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Kidney Yin Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+        {"code": "KI6", "name": "Zhaohai", "action": "Clear Deficiency Heat"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Yin"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Spleen Kidney Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Kidney Stones": [
+    {
+      "pattern": "Damp-Heat in Kidney",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Clear Kidney Heat"},
+        {"code": "BL54", "name": "Weizhong", "action": "Promote Urination"},
+        {"code": "KI7", "name": "Fuliu", "action": "Promote Urination"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Qi Stagnation",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Channels"},
+        {"code": "BL40", "name": "Weizhong", "action": "Remove Stagnation"},
+        {"code": "CV3", "name": "Zhongji", "action": "Urinary Channel"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Cold Stagnation",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Warm Kidneys"},
+        {"code": "CV4", "name": "Guanyuan", "action": "Warm Yang"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"},
+        {"code": "KI7", "name": "Fuliu", "action": "Warming Point"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Urinary Tract Infection": [
+    {
+      "pattern": "Damp-Heat in Bladder",
+      "points": [
+        {"code": "BL39", "name": "Weiyang", "action": "Bladder Shu"},
+        {"code": "BL54", "name": "Weizhong", "action": "Clear Heat"},
+        {"code": "CV3", "name": "Zhongji", "action": "Bladder Mu"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Heart Fire Attacking Bladder",
+      "points": [
+        {"code": "HT7", "name": "Shenmen", "action": "Clear Heart Fire"},
+        {"code": "PC6", "name": "Neiguan", "action": "Clear Heat"},
+        {"code": "BL39", "name": "Weiyang", "action": "Bladder Channel"},
+        {"code": "CV3", "name": "Zhongji", "action": "Urinary Point"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Frequent Urination": [
+    {
+      "pattern": "Kidney Qi Deficiency",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+        {"code": "CV6", "name": "Qihai", "action": "Strengthen Qi"},
+        {"code": "CV4", "name": "Guanyuan", "action": "Nourish Origin"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Spleen Kidney Qi Sinking",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "BL20", "name": "Pishu", "action": "Lift Qi"},
+        {"code": "BL23", "name": "Shenshu", "action": "Support Kidneys"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Nocturia": [
+    {
+      "pattern": "Kidney Yang Deficiency",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Warm Kidney Yang"},
+        {"code": "GV4", "name": "Mingmen", "action": "Warm Yang"},
+        {"code": "CV4", "name": "Guanyuan", "action": "Nourish Yang"},
+        {"code": "KI7", "name": "Fuliu", "action": "Stop Nocturia"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Kidney Yin Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Yin"},
+        {"code": "KI6", "name": "Zhaohai", "action": "Clear Empty Heat"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Yin"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Proteinuria": [
+    {
+      "pattern": "Spleen Kidney Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Kidney Qi Deficiency",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+        {"code": "KI3", "name": "Taixi", "action": "Strengthen Origin"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"},
+        {"code": "GV4", "name": "Mingmen", "action": "Strengthen"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Hematuria": [
+    {
+      "pattern": "Damp-Heat in Bladder",
+      "points": [
+        {"code": "BL39", "name": "Weiyang", "action": "Clear Damp-Heat"},
+        {"code": "BL54", "name": "Weizhong", "action": "Cool Blood"},
+        {"code": "CV3", "name": "Zhongji", "action": "Bladder Mu"},
+        {"code": "SP10", "name": "Xuehai", "action": "Cool Blood"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Kidney Yin Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Yin"},
+        {"code": "KI6", "name": "Zhaohai", "action": "Clear Empty Heat"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Kidney Failure": [
+    {
+      "pattern": "Kidney Yang Collapse",
+      "points": [
+        {"code": "GV4", "name": "Mingmen", "action": "Resuscitate Yang"},
+        {"code": "CV4", "name": "Guanyuan", "action": "Warm Origin"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"},
+        {"code": "BL23", "name": "Shenshu", "action": "Support Kidneys"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Qi and Yin Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Yin"},
+        {"code": "CV4", "name": "Guanyuan", "action": "Nourish Origin"},
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Polycystic Kidney Disease": [
+    {
+      "pattern": "Dampness Accumulation",
+      "points": [
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "CV9", "name": "Shuifen", "action": "Remove Fluid"},
+        {"code": "KI7", "name": "Fuliu", "action": "Promote Urination"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Qi Stagnation",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Glomerulonephritis": [
+    {
+      "pattern": "Damp-Heat",
+      "points": [
+        {"code": "BL39", "name": "Weiyang", "action": "Clear Damp-Heat"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "SP10", "name": "Xuehai", "action": "Cool Blood"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Spleen Kidney Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Nephrotic Syndrome": [
+    {
+      "pattern": "Spleen Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "BL20", "name": "Pishu", "action": "Lift Qi"},
+        {"code": "CV9", "name": "Shuifen", "action": "Drain Water"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Resolve Damp"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Kidney Yang Deficiency",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Warm Kidneys"},
+        {"code": "GV4", "name": "Mingmen", "action": "Warm Yang"},
+        {"code": "CV4", "name": "Guanyuan", "action": "Nourish Origin"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Pyelonephritis": [
+    {
+      "pattern": "Damp-Heat in Kidney",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Clear Kidney Heat"},
+        {"code": "BL39", "name": "Weiyang", "action": "Clear Damp-Heat"},
+        {"code": "BL54", "name": "Weizhong", "action": "Remove Infection"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Kidney Yin Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Yin"},
+        {"code": "KI6", "name": "Zhaohai", "action": "Clear Deficiency Heat"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Renal Cyst": [
+    {
+      "pattern": "Qi Stagnation",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Sinews"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Dampness",
+      "points": [
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "CV9", "name": "Shuifen", "action": "Remove Fluid"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "KI7", "name": "Fuliu", "action": "Promote Urination"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Urinary Retention": [
+    {
+      "pattern": "Kidney Yang Deficiency",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Warm Kidneys"},
+        {"code": "CV3", "name": "Zhongji", "action": "Promote Urination"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"},
+        {"code": "KI7", "name": "Fuliu", "action": "Urination Point"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Damp-Heat Obstruction",
+      "points": [
+        {"code": "BL39", "name": "Weiyang", "action": "Clear Damp-Heat"},
+        {"code": "BL54", "name": "Weizhong", "action": "Promote Urination"},
+        {"code": "CV3", "name": "Zhongji", "action": "Bladder Mu"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Acute Kidney Injury": [
+    {
+      "pattern": "Heat-toxin Damaging Kidneys",
+      "points": [
+        {"code": "LI11", "name": "Quchi", "action": "Clear Heat, Detoxify"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Clear Heat"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "BL39", "name": "Weiyang", "action": "Bladder Channel"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Qi and Yin Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Yin"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "CV6", "name": "Qihai", "action": "Strengthen Origin"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Water Overflow",
+      "points": [
+        {"code": "CV9", "name": "Shuifen", "action": "Drain Water"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"},
+        {"code": "KI7", "name": "Fuliu", "action": "Promote Urination"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Diabetic Nephropathy": [
+    {
+      "pattern": "Yin Deficiency with Heat",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+        {"code": "KI6", "name": "Zhaohai", "action": "Clear Deficiency Heat"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Yin"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Spleen Kidney Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Damp-Heat Accumulation",
+      "points": [
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "ST40", "name": "Fenglong", "action": "Clear Damp-Heat"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Channel"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Resolution Point"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Hypertensive Nephropathy": [
+    {
+      "pattern": "Liver Yang Rising",
+      "points": [
+        {"code": "GB20", "name": "Fengchi", "action": "Subdue Liver Yang"},
+        {"code": "LR3", "name": "Taichong", "action": "Pacify Liver"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Sinews"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Kidney Yin Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+        {"code": "KI6", "name": "Zhaohai", "action": "Clear Empty Heat"},
+        {"code": "BL18", "name": "Ganshu", "action": "Nourish Liver Yin"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Kidney Essence Deficiency",
+      "points": [
+        {"code": "GV4", "name": "Mingmen", "action": "Strengthen Origin"},
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Essence"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Lupus Nephritis": [
+    {
+      "pattern": "Damp-Heat in Kidney",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Clear Damp-Heat"},
+        {"code": "BL39", "name": "Weiyang", "action": "Clear Heat"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "SP10", "name": "Xuehai", "action": "Cool Blood"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Yin Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+        {"code": "KI6", "name": "Zhaohai", "action": "Clear Empty Heat"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Yin"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Qi and Blood Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"},
+        {"code": "BL20", "name": "Pishu", "action": "Strengthen Spleen"},
+        {"code": "BL23", "name": "Shenshu", "action": "Support Kidneys"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "IgA Nephropathy": [
+    {
+      "pattern": "Damp-Heat in Kidney",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Clear Damp-Heat"},
+        {"code": "BL39", "name": "Weiyang", "action": "Bladder Channel"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "SP10", "name": "Xuehai", "action": "Cool Blood"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Spleen Kidney Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Blood Heat",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Cool Blood Heat"},
+        {"code": "LI11", "name": "Quchi", "action": "Clear Heat"},
+        {"code": "BL17", "name": "Geshu", "action": "Blood Moving"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Membranous Nephropathy": [
+    {
+      "pattern": "Spleen Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "BL20", "name": "Pishu", "action": "Lift Qi"},
+        {"code": "CV9", "name": "Shuifen", "action": "Drain Water"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Kidney Yin Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+        {"code": "KI6", "name": "Zhaohai", "action": "Clear Empty Heat"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Minimal Change Disease": [
+    {
+      "pattern": "Spleen Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "BL20", "name": "Pishu", "action": "Lift Spleen Qi"},
+        {"code": "CV9", "name": "Shuifen", "action": "Drain Water"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Dampness",
+      "points": [
+        {"code": "SP9", "name": "Yinlingquan", "action": "Resolve Dampness"},
+        {"code": "CV9", "name": "Shuifen", "action": "Remove Fluid"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "ST40", "name": "Fenglong", "action": "Clear Damp"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Focal Segmental Glomerulosclerosis": [
+    {
+      "pattern": "Spleen Kidney Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Channel"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Hydronephrosis": [
+    {
+      "pattern": "Dampness Obstruction",
+      "points": [
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "CV9", "name": "Shuifen", "action": "Remove Fluid"},
+        {"code": "BL39", "name": "Weiyang", "action": "Promote Urination"},
+        {"code": "KI7", "name": "Fuliu", "action": "Urination Point"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Qi Stagnation",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Channels"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Renal Artery Stenosis": [
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Channel"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Liver Yang Rising",
+      "points": [
+        {"code": "GB20", "name": "Fengchi", "action": "Subdue Liver Yang"},
+        {"code": "LR3", "name": "Taichong", "action": "Pacify Liver"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Tubulointerstitial Nephritis": [
+    {
+      "pattern": "Damp-Heat in Kidney",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Clear Damp-Heat"},
+        {"code": "BL39", "name": "Weiyang", "action": "Clear Heat"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "CV3", "name": "Zhongji", "action": "Resolution Point"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Yin Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+        {"code": "KI6", "name": "Zhaohai", "action": "Clear Deficiency Heat"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Yin"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Restless Leg Syndrome": [
+    {
+      "pattern": "Liver Blood Deficiency",
+      "points": [
+        {"code": "BL18", "name": "Ganshu", "action": "Nourish Liver Blood"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "LR3", "name": "Taichong", "action": "Sooth Liver"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Kidney Yin Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+        {"code": "KI6", "name": "Zhaohai", "action": "Clear Empty Heat"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Trigeminal Neuralgia": [
+    {
+      "pattern": "Liver Fire",
+      "points": [
+        {"code": "LR2", "name": "Xingjian", "action": "Clear Liver Fire"},
+        {"code": "GB20", "name": "Fengchi", "action": "Clear Heat"},
+        {"code": "LI4", "name": "Hegu", "action": "Move Qi, Stop Pain"},
+        {"code": "ST6", "name": "Jiache", "action": "Jaw Point"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Wind-Cold Invasion",
+      "points": [
+        {"code": "GB20", "name": "Fengchi", "action": "Expel Wind"},
+        {"code": "LI4", "name": "Hegu", "action": "Open Channel"},
+        {"code": "ST7", "name": "Xiaguan", "action": "Face Channel"},
+        {"code": "SI18", "name": "Quanliao", "action": "Face Point"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Move Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Blood Moving"},
+        {"code": "ST6", "name": "Jiache", "action": "Jaw Pain Point"},
+        {"code": "ST7", "name": "Xiaguan", "action": "Facial Channel"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Postherpetic Neuralgia": [
+    {
+      "pattern": "Damp-Heat in Liver",
+      "points": [
+        {"code": "BL18", "name": "Ganshu", "action": "Clear Liver Heat"},
+        {"code": "LR2", "name": "Xingjian", "action": "Clear Damp-Heat"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Clear Heat"},
+        {"code": "LI4", "name": "Hegu", "action": "Detoxify"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Qi and Yin Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Yin"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"},
+        {"code": "CV6", "name": "Qihai", "action": "Strengthen Origin"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Tourette Syndrome": [
+    {
+      "pattern": "Liver Wind",
+      "points": [
+        {"code": "GB20", "name": "Fengchi", "action": "Extinguish Wind"},
+        {"code": "LR3", "name": "Taichong", "action": "Calm Wind"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "GV20", "name": "Baihui", "action": "Calm Mind"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Heart Liver Excess",
+      "points": [
+        {"code": "HT7", "name": "Shenmen", "action": "Calm Heart"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm Spirit"},
+        {"code": "LR3", "name": "Taichong", "action": "Sooth Liver"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Spleen Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"},
+        {"code": "BL20", "name": "Pishu", "action": "Strengthen"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Stomach Mu"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Huntingtons Disease": [
+    {
+      "pattern": "Liver Kidney Yin Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+        {"code": "BL18", "name": "Ganshu", "action": "Nourish Liver Yin"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Blood Deficiency",
+      "points": [
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "BL17", "name": "Geshu", "action": "Blood Moving"},
+        {"code": "HT7", "name": "Shenmen", "action": "Calm Mind"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Amyotrophic Lateral Sclerosis": [
+    {
+      "pattern": "Liver Kidney Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "CV6", "name": "Qihai", "action": "Nourish Qi"},
+        {"code": "BL20", "name": "Pishu", "action": "Strengthen Spleen"},
+        {"code": "KI7", "name": "Fuliu", "action": "Muscle Point"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Myasthenia Gravis": [
+    {
+      "pattern": "Spleen Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "BL20", "name": "Pishu", "action": "Lift Qi"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Stomach Mu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Kidney Qi Deficiency",
+      "points": [
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Origin"},
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Vertigo": [
+    {
+      "pattern": "Liver Yang Rising",
+      "points": [
+        {"code": "GB20", "name": "Fengchi", "action": "Subdue Liver Yang"},
+        {"code": "GB8", "name": "Shuaigu", "action": "Headache/Vertigo"},
+        {"code": "LR3", "name": "Taichong", "action": "Pacify Liver"},
+        {"code": "SJ5", "name": "Waiguan", "action": "Release Exterior"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Phlegm-Dampness Obstruction",
+      "points": [
+        {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm Mind"},
+        {"code": "GB20", "name": "Fengchi", "action": "Clear Damp"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Kidney Essence Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Essence"},
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidney"},
+        {"code": "GV4", "name": "Mingmen", "action": "Strengthen Origin"},
+        {"code": "GB20", "name": "Fengchi", "action": "Vertigo Point"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Menieres Disease": [
+    {
+      "pattern": "Liver Kidney Yin Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+        {"code": "KI6", "name": "Zhaohai", "action": "Clear Empty Heat"},
+        {"code": "BL18", "name": "Ganshu", "action": "Nourish Liver"},
+        {"code": "GB20", "name": "Fengchi", "action": "Ear Point"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Phlegm-Dampness",
+      "points": [
+        {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "SI19", "name": "Tinggong", "action": "Ear Point"},
+        {"code": "SJ17", "name": "Yifeng", "action": "Ear Channel"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Tinnitus": [
+    {
+      "pattern": "Kidney Yin Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+        {"code": "KI6", "name": "Zhaohai", "action": "Clear Empty Heat"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "SI19", "name": "Tinggong", "action": "Ear Point"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Liver Fire Flaming Upward",
+      "points": [
+        {"code": "LR2", "name": "Xingjian", "action": "Clear Liver Fire"},
+        {"code": "GB20", "name": "Fengchi", "action": "Clear Heat"},
+        {"code": "SI18", "name": "Quanliao", "action": "Side of Face"},
+        {"code": "SJ5", "name": "Waiguan", "action": "Ear Channel"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Essential Tremor": [
+    {
+      "pattern": "Liver Wind",
+      "points": [
+        {"code": "GB20", "name": "Fengchi", "action": "Extinguish Wind"},
+        {"code": "LR3", "name": "Taichong", "action": "Calm Wind"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm Spirit"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Kidney Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+        {"code": "GV4", "name": "Mingmen", "action": "Strengthen Origin"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Dystonia": [
+    {
+      "pattern": "Liver Wind",
+      "points": [
+        {"code": "GB20", "name": "Fengchi", "action": "Extinguish Wind"},
+        {"code": "LR3", "name": "Taichong", "action": "Sooth Liver"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm Spirit"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Blood Deficiency",
+      "points": [
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "BL17", "name": "Geshu", "action": "Blood Moving"},
+        {"code": "BL18", "name": "Ganshu", "action": "Nourish Liver"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Chronic Obstructive Pulmonary Disease": [
+    {
+      "pattern": "Lung Qi Deficiency",
+      "points": [
+        {"code": "LU7", "name": "Lieque", "action": "Open Lung Channel"},
+        {"code": "LU1", "name": "Zhongfu", "action": "Lung Front Mu"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "BL13", "name": "Feishu", "action": "Lung Shu"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Kidney Qi Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"},
+        {"code": "KI7", "name": "Fuliu", "action": "Breathing Point"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Phlegm-Dampness Obstruction",
+      "points": [
+        {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "LU9", "name": "Taiyuan", "action": "Lung Yuan"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Resolve Phlegm"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Emphysema": [
+    {
+      "pattern": "Lung Qi Deficiency",
+      "points": [
+        {"code": "LU7", "name": "Lieque", "action": "Open Lung Channel"},
+        {"code": "LU1", "name": "Zhongfu", "action": "Lung Front Mu"},
+        {"code": "BL13", "name": "Feishu", "action": "Lung Shu"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Kidney Yang Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+        {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+        {"code": "GV4", "name": "Mingmen", "action": "Warm Yang"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Pulmonary Fibrosis": [
+    {
+      "pattern": "Lung Yin Deficiency",
+      "points": [
+        {"code": "LU9", "name": "Taiyuan", "action": "Nourish Lung Yin"},
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+        {"code": "BL13", "name": "Feishu", "action": "Lung Shu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Yin"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+        {"code": "LU5", "name": "Chize", "action": "Lung Channel"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Tuberculosis": [
+    {
+      "pattern": "Lung Yin Deficiency",
+      "points": [
+        {"code": "LU9", "name": "Taiyuan", "action": "Nourish Lung Yin"},
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+        {"code": "BL13", "name": "Feishu", "action": "Lung Shu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Qi and Yin Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "CV6", "name": "Qihai", "action": "Strengthen Origin"},
+        {"code": "BL20", "name": "Pishu", "action": "Strengthen Spleen"},
+        {"code": "BL23", "name": "Shenshu", "action": "Support Kidneys"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Pleural Effusion": [
+    {
+      "pattern": "Dampness Accumulation",
+      "points": [
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "CV9", "name": "Shuifen", "action": "Remove Fluid"},
+        {"code": "BL39", "name": "Weiyang", "action": "Bladder Channel"},
+        {"code": "LU5", "name": "Chize", "action": "Clear Damp"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Spleen Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "BL20", "name": "Pishu", "action": "Lift Qi"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"},
+        {"code": "CV9", "name": "Shuifen", "action": "Drain Water"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Pulmonary Embolism": [
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+        {"code": "LU5", "name": "Chize", "action": "Lung Channel"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "CV6", "name": "Qihai", "action": "Strengthen Origin"},
+        {"code": "BL13", "name": "Feishu", "action": "Lung Shu"},
+        {"code": "LU7", "name": "Lieque", "action": "Open Channel"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Pneumothorax": [
+    {
+      "pattern": "Qi Stagnation",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+        {"code": "LU7", "name": "Lieque", "action": "Open Channel"},
+        {"code": "PC6", "name": "Neiguan", "action": "Regulate Qi"},
+        {"code": "CV17", "name": "Danzhong", "action": "Chest Point"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "CV6", "name": "Qihai", "action": "Strengthen Origin"},
+        {"code": "LU1", "name": "Zhongfu", "action": "Lung Mu"},
+        {"code": "BL13", "name": "Feishu", "action": "Lung Shu"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Bronchiectasis": [
+    {
+      "pattern": "Dampness and Phlegm",
+      "points": [
+        {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "LU5", "name": "Chize", "action": "Clear Phlegm"},
+        {"code": "BL13", "name": "Feishu", "action": "Lung Shu"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Blood Heat",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Cool Blood"},
+        {"code": "LI11", "name": "Quchi", "action": "Clear Heat"},
+        {"code": "LU6", "name": "Kongzui", "action": "Lung Yuan"},
+        {"code": "BL17", "name": "Geshu", "action": "Blood Moving"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Sleep Apnea": [
+    {
+      "pattern": "Phlegm Obstruction",
+      "points": [
+        {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm Spirit"},
+        {"code": "LU7", "name": "Lieque", "action": "Open Channel"},
+        {"code": "GV20", "name": "Baihui", "action": "Raise Qi"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Spleen Kidney Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Chronic Cough": [
+    {
+      "pattern": "Lung Qi Deficiency",
+      "points": [
+        {"code": "LU7", "name": "Lieque", "action": "Open Lung Channel"},
+        {"code": "LU9", "name": "Taiyuan", "action": "Strengthen Lung"},
+        {"code": "BL13", "name": "Feishu", "action": "Lung Shu"},
+        {"code": "CV22", "name": "Lianquan", "action": "Throat Point"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Phlegm-Dampness",
+      "points": [
+        {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "LU5", "name": "Chize", "action": "Clear Phlegm"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Stomach Mu"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Liver Fire Attacking Lung",
+      "points": [
+        {"code": "LR2", "name": "Xingjian", "action": "Clear Liver Fire"},
+        {"code": "LU2", "name": "Yunmen", "action": "Lung Channel"},
+        {"code": "GB20", "name": "Fengchi", "action": "Clear Heat"},
+        {"code": "LI4", "name": "Hegu", "action": "Move Qi"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Hemoptysis": [
+    {
+      "pattern": "Lung Fire",
+      "points": [
+        {"code": "LU5", "name": "Chize", "action": "Clear Lung Heat"},
+        {"code": "LU10", "name": "Yuji", "action": "Lung Channel"},
+        {"code": "BL13", "name": "Feishu", "action": "Lung Shu"},
+        {"code": "SP10", "name": "Xuehai", "action": "Cool Blood"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Lung Yin Deficiency",
+      "points": [
+        {"code": "LU9", "name": "Taiyuan", "action": "Nourish Lung Yin"},
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Yin"},
+        {"code": "BL13", "name": "Feishu", "action": "Lung Shu"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Laryngitis": [
+    {
+      "pattern": "Lung Heat",
+      "points": [
+        {"code": "LU5", "name": "Chize", "action": "Clear Heat"},
+        {"code": "LI4", "name": "Hegu", "action": "Clear Fire"},
+        {"code": "CV22", "name": "Lianquan", "action": "Throat Point"},
+        {"code": "KD6", "name": "Zhaohai", "action": "Throat Point"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Lung Yin Deficiency",
+      "points": [
+        {"code": "LU9", "name": "Taiyuan", "action": "Nourish Lung Yin"},
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Yin"},
+        {"code": "CV22", "name": "Lianquan", "action": "Throat"},
+        {"code": "BL13", "name": "Feishu", "action": "Lung Shu"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Sinusitis": [
+    {
+      "pattern": "Lung Heat",
+      "points": [
+        {"code": "LI4", "name": "Hegu", "action": "Clear Heat"},
+        {"code": "LI11", "name": "Quchi", "action": "Clear Heat"},
+        {"code": "GB20", "name": "Fengchi", "action": "Sinus Point"},
+        {"code": "Yintang", "name": "Yintang", "action": "Between Eyebrows"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Damp-Heat in Lung",
+      "points": [
+        {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "LU5", "name": "Chize", "action": "Clear Damp"},
+        {"code": "BL13", "name": "Feishu", "action": "Lung Shu"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Acid Reflux (GERD)": [
+    {
+      "pattern": "Stomach Fire",
+      "points": [
+        {"code": "ST44", "name": "Neiting", "action": "Clear Stomach Fire"},
+        {"code": "PC6", "name": "Neiguan", "action": "Harmonize Stomach"},
+        {"code": "LI4", "name": "Hegu", "action": "Downbear Fire"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Stomach Mu"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Liver Attacking Stomach",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Sooth Liver"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm Stomach"},
+        {"code": "LV13", "name": "Qimen", "action": "Liver Front Mu"},
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Stomach"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Spleen Stomach Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize Spleen"},
+        {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Stomach Mu"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Gastritis": [
+    {
+      "pattern": "Stomach Heat",
+      "points": [
+        {"code": "ST44", "name": "Neiting", "action": "Clear Stomach Heat"},
+        {"code": "LI4", "name": "Hegu", "action": "Clear Heat"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm Stomach"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Stomach Mu"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Cold Invasion in Stomach",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Warm Stomach"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Stomach Mu"},
+        {"code": "PC6", "name": "Neiguan", "action": "Harmonize"},
+        {"code": "ST25", "name": "Tianshu", "action": "Intestine Mu"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Spleen Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "BL20", "name": "Pishu", "action": "Lift Qi"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Stomach Mu"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Peptic Ulcer": [
+    {
+      "pattern": "Stomach Fire",
+      "points": [
+        {"code": "ST44", "name": "Neiting", "action": "Clear Fire"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm Pain"},
+        {"code": "LI4", "name": "Hegu", "action": "Move Qi"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Heal Ulcer"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+        {"code": "PC6", "name": "Neiguan", "action": "Heal Ulcer"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Spleen Stomach Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"},
+        {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Irritable Bowel Syndrome": [
+    {
+      "pattern": "Liver Attacking Spleen",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Sooth Liver"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm Spirit"},
+        {"code": "ST25", "name": "Tianshu", "action": "Intestine Mu"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Spleen Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"},
+        {"code": "BL20", "name": "Pishu", "action": "Lift Qi"},
+        {"code": "ST25", "name": "Tianshu", "action": "Intestine Channel"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Damp-Cold in Intestine",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Warm Channel"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "ST25", "name": "Tianshu", "action": "Intestine Mu"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Diarrhea": [
+    {
+      "pattern": "Spleen Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"},
+        {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+        {"code": "ST25", "name": "Tianshu", "action": "Stop Diarrhea"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Cold-Damp Invasion",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Dispel Cold"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"},
+        {"code": "ST25", "name": "Tianshu", "action": "Intestine Mu"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Liver Attacking Spleen",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Sooth Liver"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm"},
+        {"code": "ST36", "name": "Zusanli", "action": "Stop Diarrhea"},
+        {"code": "ST25", "name": "Tianshu", "action": "Intestine"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Constipation": [
+    {
+      "pattern": "Large Intestine Heat",
+      "points": [
+        {"code": "LI11", "name": "Quchi", "action": "Clear Heat"},
+        {"code": "LI4", "name": "Hegu", "action": "Move Qi"},
+        {"code": "ST25", "name": "Tianshu", "action": "Intestine Mu"},
+        {"code": "SP15", "name": "Dachangshu", "action": "Intestine Shu"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"},
+        {"code": "BL20", "name": "Pishu", "action": "Strengthen"},
+        {"code": "CV6", "name": "Qihai", "action": "Promote"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Cold Stagnation",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Warm Channel"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Damp"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"},
+        {"code": "ST25", "name": "Tianshu", "action": "Intestine Mu"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Abdominal Pain": [
+    {
+      "pattern": "Cold Invasion",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Dispel Cold"},
+        {"code": "CV6", "name": "Qihai", "action": "Warm Qi"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm Pain"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Stomach Mu"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Qi Stagnation",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+        {"code": "PC6", "name": "Neiguan", "action": "Regulate Qi"},
+        {"code": "ST36", "name": "Zusanli", "action": "Move Qi"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "CV6", "name": "Qihai", "action": "Pain Point"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Bloating": [
+    {
+      "pattern": "Spleen Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"},
+        {"code": "BL20", "name": "Pishu", "action": "Lift Qi"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Stomach Mu"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Dampness",
+      "points": [
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Resolution Point"},
+        {"code": "ST25", "name": "Tianshu", "action": "Intestine Mu"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Liver Qi Stagnation",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Nausea/Vomiting": [
+    {
+      "pattern": "Stomach Qi Rebellion",
+      "points": [
+        {"code": "PC6", "name": "Neiguan", "action": "Stop Nausea"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Harmonize Stomach"},
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Cold in Stomach",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Warm Stomach"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Warm Channel"},
+        {"code": "PC6", "name": "Neiguan", "action": "Stop Vomiting"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Liver Attacking Stomach",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Sooth Liver"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm Stomach"},
+        {"code": "ST44", "name": "Neiting", "action": "Downbear Qi"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Food Indigestion": [
+    {
+      "pattern": "Spleen Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"},
+        {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Stomach Mu"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Food Stagnation",
+      "points": [
+        {"code": "ST45", "name": "Lidui", "action": "Digest Food"},
+        {"code": "ST44", "name": "Neiting", "action": "Move Qi"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Resolution Point"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Hemorrhoids": [
+    {
+      "pattern": "Damp-Heat in Lower Jiao",
+      "points": [
+        {"code": "BL57", "name": "Chengshan", "action": "Relieve Hemorrhoids"},
+        {"code": "BL40", "name": "Weizhong", "action": "Clear Heat"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "BL30", "name": "Baihuanshu", "action": "Anal Point"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "BL30", "name": "Baihuanshu", "action": "Anal Shu"},
+        {"code": "CV6", "name": "Qihai", "action": "Strengthen Origin"},
+        {"code": "BL57", "name": "Chengshan", "action": "Anal Point"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Pancreatitis": [
+    {
+      "pattern": "Damp-Heat in Pancreas",
+      "points": [
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Clear Heat"},
+        {"code": "LV13", "name": "Qimen", "action": "Liver Front Mu"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Qi and Yin Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Yin"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"},
+        {"code": "CV6", "name": "Qihai", "action": "Strengthen Origin"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Hepatitis": [
+    {
+      "pattern": "Damp-Heat in Liver",
+      "points": [
+        {"code": "BL18", "name": "Ganshu", "action": "Clear Liver Heat"},
+        {"code": "LV2", "name": "Xingjian", "action": "Clear Damp-Heat"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Clear Heat"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Liver Yin Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+        {"code": "BL18", "name": "Ganshu", "action": "Nourish Liver"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Yin"},
+        {"code": "LV8", "name": "Ququan", "action": "Liver Yin"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Qi Stagnation",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm"},
+        {"code": "LV13", "name": "Qimen", "action": "Liver Mu"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Fatty Liver Disease": [
+    {
+      "pattern": "Damp-Heat in Liver",
+      "points": [
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+        {"code": "BL18", "name": "Ganshu", "action": "Liver Shu"},
+        {"code": "LV13", "name": "Qimen", "action": "Liver Mu"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Spleen Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "BL20", "name": "Pishu", "action": "Lift Qi"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Resolution"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Liver Qi Stagnation",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Cirrhosis": [
+    {
+      "pattern": "Liver Qi Stagnation",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm"},
+        {"code": "LV13", "name": "Qimen", "action": "Liver Mu"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+        {"code": "BL18", "name": "Ganshu", "action": "Liver Shu"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Spleen Kidney Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+        {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Gallstones": [
+    {
+      "pattern": "Gallbladder Damp-Heat",
+      "points": [
+        {"code": "GB34", "name": "Yanglingquan", "action": "Drain Damp-Heat"},
+        {"code": "GB40", "name": "Quxia", "action": "Gallbladder Point"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Qi Stagnation",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm"},
+        {"code": "GB24", "name": "Riyue", "action": "Gallbladder Mu"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Cold Stagnation",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Warm Channel"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Warm"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"},
+        {"code": "GB40", "name": "Quxia", "action": "Gallbladder"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Cholecystitis": [
+    {
+      "pattern": "Damp-Heat in Gallbladder",
+      "points": [
+        {"code": "GB34", "name": "Yanglingquan", "action": "Clear Damp-Heat"},
+        {"code": "GB40", "name": "Quxia", "action": "Clear Heat"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Damp"},
+        {"code": "GB24", "name": "Riyue", "action": "Gallbladder Mu"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Liver Qi Stagnation",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+        {"code": "GB34", "name": "Yanglingquan", "action": "Relax"},
+        {"code": "PC6", "name": "Neiguan", "action": "Calm"},
+        {"code": "GB24", "name": "Riyue", "action": "Gallbladder"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Crohns Disease": [
+    {
+      "pattern": "Damp-Heat in Intestine",
+      "points": [
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+        {"code": "ST36", "name": "Zusanli", "action": "Clear Heat"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Clear Heat"},
+        {"code": "BL25", "name": "Dachangshu", "action": "Intestine Shu"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "BL25", "name": "Dachangshu", "action": "Intestine Shu"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Qi and Yin Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Yin"},
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+        {"code": "CV6", "name": "Qihai", "action": "Strengthen"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Ulcerative Colitis": [
+    {
+      "pattern": "Damp-Heat in Large Intestine",
+      "points": [
+        {"code": "LI11", "name": "Quchi", "action": "Clear Heat"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Damp"},
+        {"code": "BL25", "name": "Dachangshu", "action": "Intestine Shu"},
+        {"code": "ST25", "name": "Tianshu", "action": "Intestine Mu"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Spleen Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"},
+        {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+        {"code": "BL25", "name": "Dachangshu", "action": "Intestine"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Blood Heat",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Cool Blood"},
+        {"code": "LI11", "name": "Quchi", "action": "Clear Heat"},
+        {"code": "BL17", "name": "Geshu", "action": "Blood Moving"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Appendicitis": [
+    {
+      "pattern": "Damp-Heat in Appendix",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Clear Heat"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Damp"},
+        {"code": "LI4", "name": "Hegu", "action": "Move Qi"},
+        {"code": "ST25", "name": "Tianshu", "action": "Intestine Mu"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+        {"code": "ST37", "name": "Shangjuxi", "action": "Large Intestine"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Hern ia": [
+    {
+      "pattern": "Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+        {"code": "CV6", "name": "Qihai", "action": "Strengthen Origin"},
+        {"code": "KI3", "name": "Taixi", "action": "Nourish"},
+        {"code": "BL23", "name": "Shenshu", "action": "Support"}
+      ],
+      "moxibustion": true
+    },
+    {
+      "pattern": "Qi Stagnation",
+      "points": [
+        {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+        {"code": "PC6", "name": "Neiguan", "action": "Regulate Qi"},
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Central"}
+      ],
+      "moxibustion": false
+    }
+  ],
+  "Anal Fissure": [
+    {
+      "pattern": "Blood Heat",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Cool Blood"},
+        {"code": "LI11", "name": "Quchi", "action": "Clear Heat"},
+        {"code": "BL57", "name": "Chengshan", "action": "Anal Point"},
+        {"code": "BL30", "name": "Baihuanshu", "action": "Anal Shu"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Blood Stasis",
+      "points": [
+        {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+        {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+        {"code": "BL57", "name": "Chengshan", "action": "Anal Channel"},
+        {"code": "ST36", "name": "Zusanli", "action": "Boost"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Spleen Qi Deficiency",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+        {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+        {"code": "CV6", "name": "Qihai", "action": "Boost Qi"},
+        {"code": "BL57", "name": "Chengshan", "action": "Heal"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Chron ic Gastritis": [
+    {
+      "pattern": "Stomach Yin Deficiency",
+      "points": [
+        {"code": "KI3", "name": "Taixi", "action": "Nourish Yin"},
+        {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"},
+        {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Stomach Mu"}
+      ],
+      "moxibustion": false
+    },
+    {
+      "pattern": "Cold Damp",
+      "points": [
+        {"code": "ST36", "name": "Zusanli", "action": "Warm Stomach"},
+        {"code": "SP9", "name": "Yinlingquan", "action": "Drain Damp"},
+        {"code": "CV12", "name": "Zhongwan", "action": "Warm"},
+        {"code": "ST25", "name": "Tianshu", "action": "Intestine Mu"}
+      ],
+      "moxibustion": true
+    }
+  ],
+  "Diabetes Type 2": [
+      {
+        "pattern": "Yin Deficiency with Heat",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+          {"code": "KI6", "name": "Zhaohai", "action": "Clear Deficiency Heat"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Yin"},
+          {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Spleen Qi Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+          {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Stomach Mu"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Damp-Heat in Middle Jiao",
+        "points": [
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Resolution Point"},
+          {"code": "LI4", "name": "Hegu", "action": "Clear Heat"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Diabetes Type 1": [
+      {
+        "pattern": "Kidney Yin Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+          {"code": "KI6", "name": "Zhaohai", "action": "Clear Empty Heat"},
+          {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Lung Qi Deficiency",
+        "points": [
+          {"code": "LU9", "name": "Taiyuan", "action": "Nourish Lung Yin"},
+          {"code": "LU7", "name": "Lieque", "action": "Open Lung Channel"},
+          {"code": "BL13", "name": "Feishu", "action": "Lung Shu"},
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Hypothyroidism": [
+      {
+        "pattern": "Kidney Yang Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yang"},
+          {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+          {"code": "GV4", "name": "Mingmen", "action": "Warm Yang"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost Qi"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Spleen Qi Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+          {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Stomach Mu"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Hyperthyroidism": [
+      {
+        "pattern": "Yin Deficiency with Fire",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Yin"},
+          {"code": "KI6", "name": "Zhaohai", "action": "Clear Empty Heat"},
+          {"code": "HT7", "name": "Shenmen", "action": "Calm Heart"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Liver Yang Rising",
+        "points": [
+          {"code": "GB20", "name": "Fengchi", "action": "Subdue Liver Yang"},
+          {"code": "LR3", "name": "Taichong", "action": "Pacify Liver"},
+          {"code": "BL18", "name": "Ganshu", "action": "Liver Shu"},
+          {"code": "GB34", "name": "Yanglingquan", "action": "Relax"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Goiter": [
+      {
+        "pattern": "Qi Stagnation",
+        "points": [
+          {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+          {"code": "PC6", "name": "Neiguan", "action": "Regulate Qi"},
+          {"code": "CV22", "name": "Lianquan", "action": "Throat Point"},
+          {"code": "ST9", "name": "Renying", "action": "Neck Point"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Phlegm Congealing",
+        "points": [
+          {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "CV22", "name": "Lianquan", "action": "Throat"},
+          {"code": "LU7", "name": "Lieque", "action": "Open Channel"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Cushing's Syndrome": [
+      {
+        "pattern": "Damp-Heat in Middle Jiao",
+        "points": [
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "ST40", "name": "Fenglong", "action": "Clear Heat"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Resolution"},
+          {"code": "LI4", "name": "Hegu", "action": "Clear Heat"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Yin Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Yin"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"},
+          {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+          {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Addison's Disease": [
+      {
+        "pattern": "Kidney Yang Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yang"},
+          {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+          {"code": "GV4", "name": "Mingmen", "action": "Warm Yang"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost Qi"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Qi and Yin Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+          {"code": "CV6", "name": "Qihai", "action": "Strengthen Origin"},
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Yin"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Polycystic Ovary Syndrome (PCOS)": [
+      {
+        "pattern": "Damp-Phlegm Congealing",
+        "points": [
+          {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Resolution Point"},
+          {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Liver Qi Stagnation",
+        "points": [
+          {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+          {"code": "PC6", "name": "Neiguan", "action": "Calm"},
+          {"code": "GB34", "name": "Yanglingquan", "action": "Relax"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Hypoglycemia": [
+      {
+        "pattern": "Spleen Qi Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+          {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Stomach Mu"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Liver Blood Deficiency",
+        "points": [
+          {"code": "BL18", "name": "Ganshu", "action": "Nourish Liver"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"},
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+          {"code": "LR3", "name": "Taichong", "action": "Sooth Liver"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Insulin Resistance": [
+      {
+        "pattern": "Spleen Qi Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+          {"code": "BL20", "name": "Pishu", "action": "Lift Qi"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Resolution"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Dampness Obstruction",
+        "points": [
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+          {"code": "CV9", "name": "Shuifen", "action": "Remove Fluid"},
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Adrenal Fatigue": [
+      {
+        "pattern": "Kidney Qi Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+          {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost Qi"},
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Qi Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+          {"code": "CV6", "name": "Qihai", "action": "Strengthen Origin"},
+          {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+          {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Thyroid Nodules": [
+      {
+        "pattern": "Qi Stagnation",
+        "points": [
+          {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+          {"code": "PC6", "name": "Neiguan", "action": "Regulate"},
+          {"code": "CV22", "name": "Lianquan", "action": "Throat Point"},
+          {"code": "ST9", "name": "Renying", "action": "Neck"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Phlegm Congealing",
+        "points": [
+          {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "CV22", "name": "Lianquan", "action": "Resolution"},
+          {"code": "LU7", "name": "Lieque", "action": "Open Channel"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Hashimoto's Thyroiditis": [
+      {
+        "pattern": "Qi Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+          {"code": "CV6", "name": "Qihai", "action": "Strengthen Origin"},
+          {"code": "BL20", "name": "Pishu", "action": "Strengthen"},
+          {"code": "BL23", "name": "Shenshu", "action": "Support"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Yin Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Yin"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"},
+          {"code": "BL13", "name": "Feishu", "action": "Lung Shu"},
+          {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Graves' Disease": [
+      {
+        "pattern": "Yin Deficiency with Fire",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Yin"},
+          {"code": "KI6", "name": "Zhaohai", "action": "Clear Empty Heat"},
+          {"code": "HT7", "name": "Shenmen", "action": "Calm Heart"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Liver Yang Rising",
+        "points": [
+          {"code": "GB20", "name": "Fengchi", "action": "Subdue Liver Yang"},
+          {"code": "LR3", "name": "Taichong", "action": "Pacify"},
+          {"code": "GB34", "name": "Yanglingquan", "action": "Relax"},
+          {"code": "PC6", "name": "Neiguan", "action": "Calm"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Menstrual Cramps (Dysmenorrhea)": [
+      {
+        "pattern": "Blood Stasis",
+        "points": [
+          {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+          {"code": "BL17", "name": "Geshu", "action": "Blood Moving"},
+          {"code": "CV6", "name": "Qihai", "action": "Regulate Blood"},
+          {"code": "GB34", "name": "Yanglingquan", "action": "Relax Tendons"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Cold Invasion",
+        "points": [
+          {"code": "CV6", "name": "Qihai", "action": "Warm Channel"},
+          {"code": "ST36", "name": "Zusanli", "action": "Dispel Cold"},
+          {"code": "CV3", "name": "Zhongji", "action": "Lower Jiao Point"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Liver Qi Stagnation",
+        "points": [
+          {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+          {"code": "PC6", "name": "Neiguan", "action": "Calm"},
+          {"code": "GB34", "name": "Yanglingquan", "action": "Relax"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Irregular Menstruation": [
+      {
+        "pattern": "Liver Qi Stagnation",
+        "points": [
+          {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+          {"code": "PC6", "name": "Neiguan", "action": "Calm"},
+          {"code": "GB34", "name": "Yanglingquan", "action": "Relax"},
+          {"code": "BL18", "name": "Ganshu", "action": "Liver Shu"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Spleen Qi Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+          {"code": "BL20", "name": "Pishu", "action": "Lift Qi"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Resolution"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Heavy Menstruation (Menorrhagia)": [
+      {
+        "pattern": "Spleen Qi Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+          {"code": "BL20", "name": "Pishu", "action": "Lift Qi"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost Qi"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Blood Heat",
+        "points": [
+          {"code": "SP10", "name": "Xuehai", "action": "Cool Blood"},
+          {"code": "LI11", "name": "Quchi", "action": "Clear Heat"},
+          {"code": "BL17", "name": "Geshu", "action": "Blood Moving"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Clear"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Menstrual Cramps (Dysmenorrhea)": [
+      {
+        "pattern": "Blood Deficiency",
+        "points": [
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"},
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+          {"code": "BL20", "name": "Pishu", "action": "Strengthen Spleen"},
+          {"code": "BL17", "name": "Geshu", "action": "Blood Moving"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Kidney Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+          {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost Origin"},
+          {"code": "ST36", "name": "Zusanli", "action": "Strengthen"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "PCOS (Polycystic Ovary Syndrome)": [
+      {
+        "pattern": "Damp-Phlegm Congealing",
+        "points": [
+          {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Resolution Point"},
+          {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Liver Qi Stagnation",
+        "points": [
+          {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+          {"code": "PC6", "name": "Neiguan", "action": "Calm"},
+          {"code": "GB34", "name": "Yanglingquan", "action": "Relax"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Endometriosis": [
+      {
+        "pattern": "Blood Stasis",
+        "points": [
+          {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+          {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+          {"code": "CV6", "name": "Qihai", "action": "Regulate Blood"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Cold Congealing",
+        "points": [
+          {"code": "CV6", "name": "Qihai", "action": "Warm Channel"},
+          {"code": "ST36", "name": "Zusanli", "action": "Dispel Cold"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"},
+          {"code": "CV3", "name": "Zhongji", "action": "Lower Jiao"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Fibroids (Uterine)": [
+      {
+        "pattern": "Blood Stasis",
+        "points": [
+          {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+          {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+          {"code": "CV6", "name": "Qihai", "action": "Regulate"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Qi Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+          {"code": "CV6", "name": "Qihai", "action": "Strengthen Origin"},
+          {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+          {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Ovarian Cysts": [
+      {
+        "pattern": "Phlegm-Damp Congealing",
+        "points": [
+          {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Resolution"},
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Liver Qi Stagnation",
+        "points": [
+          {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+          {"code": "PC6", "name": "Neiguan", "action": "Calm"},
+          {"code": "GB34", "name": "Yanglingquan", "action": "Relax"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Infertility (Female)": [
+      {
+        "pattern": "Kidney Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+          {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost Origin"},
+          {"code": "CV4", "name": "Guanyuan", "action": "Lower Dantian"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Blood Deficiency",
+        "points": [
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"},
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+          {"code": "BL20", "name": "Pishu", "action": "Strengthen Spleen"},
+          {"code": "BL17", "name": "Geshu", "action": "Blood Moving"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Liver Qi Stagnation",
+        "points": [
+          {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+          {"code": "PC6", "name": "Neiguan", "action": "Calm"},
+          {"code": "GB34", "name": "Yanglingquan", "action": "Relax"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Menopause Symptoms": [
+      {
+        "pattern": "Kidney Yin Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+          {"code": "KI6", "name": "Zhaohai", "action": "Clear Empty Heat"},
+          {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Kidney Yang Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yang"},
+          {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+          {"code": "GV4", "name": "Mingmen", "action": "Warm Yang"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Yin Deficiency with Fire",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Yin"},
+          {"code": "KI6", "name": "Zhaohai", "action": "Clear Heat"},
+          {"code": "HT7", "name": "Shenmen", "action": "Calm Heart"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Premenstrual Syndrome (PMS)": [
+      {
+        "pattern": "Liver Qi Stagnation",
+        "points": [
+          {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+          {"code": "PC6", "name": "Neiguan", "action": "Calm"},
+          {"code": "GB34", "name": "Yanglingquan", "action": "Relax"},
+          {"code": "BL18", "name": "Ganshu", "action": "Liver Shu"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Spleen Qi Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+          {"code": "BL20", "name": "Pishu", "action": "Lift Qi"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Resolution"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Amenorrhea": [
+      {
+        "pattern": "Blood Deficiency",
+        "points": [
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"},
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+          {"code": "BL20", "name": "Pishu", "action": "Strengthen Spleen"},
+          {"code": "BL17", "name": "Geshu", "action": "Blood Moving"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Kidney Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+          {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost Origin"},
+          {"code": "CV4", "name": "Guanyuan", "action": "Lower Dantian"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Erectile Dysfunction": [
+      {
+        "pattern": "Kidney Yang Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+          {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+          {"code": "GV4", "name": "Mingmen", "action": "Warm Yang"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Kidney Yin Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+          {"code": "KI6", "name": "Zhaohai", "action": "Clear Empty Heat"},
+          {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"}
+        ],
+        "moxibustion": false
+      }
+  ],
+  "Metabolic Syndrome": [
+      {
+        "pattern": "Damp-Heat Obstruction",
+        "points": [
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Resolution Point"},
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Spleen Qi Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+          {"code": "BL20", "name": "Pishu", "action": "Lift Qi"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Resolution"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Obesity": [
+      {
+        "pattern": "Spleen Qi Deficiency with Dampness",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Resolution"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Damp-Heat Accumulation",
+        "points": [
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "ST40", "name": "Fenglong", "action": "Clear Heat"},
+          {"code": "LI4", "name": "Hegu", "action": "Clear Heat"},
+          {"code": "LI11", "name": "Quchi", "action": "Clear Heat"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Qi Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+          {"code": "CV6", "name": "Qihai", "action": "Strengthen Origin"},
+          {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+          {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Hormonal Imbalance": [
+      {
+        "pattern": "Kidney Liver Imbalance",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+          {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+          {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+          {"code": "BL18", "name": "Ganshu", "action": "Liver Shu"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Yin Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Yin"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"},
+          {"code": "BL13", "name": "Feishu", "action": "Lung Shu"},
+          {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Low Testosterone": [
+      {
+        "pattern": "Kidney Yang Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yang"},
+          {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+          {"code": "GV4", "name": "Mingmen", "action": "Warm Yang"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Kidney Yin Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+          {"code": "KI6", "name": "Zhaohai", "action": "Clear Empty Heat"},
+          {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Hirsutism": [
+      {
+        "pattern": "Damp-Heat in Lower Jiao",
+        "points": [
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "ST40", "name": "Fenglong", "action": "Clear Heat"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Clear"},
+          {"code": "CV3", "name": "Zhongji", "action": "Lower Jiao"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Liver Qi Stagnation",
+        "points": [
+          {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+          {"code": "PC6", "name": "Neiguan", "action": "Calm"},
+          {"code": "GB34", "name": "Yanglingquan", "action": "Relax"},
+          {"code": "BL18", "name": "Ganshu", "action": "Liver Shu"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Growth Disorders": [
+      {
+        "pattern": "Kidney Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+          {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+          {"code": "GV4", "name": "Mingmen", "action": "Strengthen Origin"},
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Spleen Qi Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+          {"code": "BL20", "name": "Pishu", "action": "Lift Qi"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Resolution"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Congenital Adrenal Hyperplasia": [
+      {
+        "pattern": "Kidney Yang Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yang"},
+          {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+          {"code": "GV4", "name": "Mingmen", "action": "Warm Yang"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Spleen Qi Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+          {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Resolution"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Prolactinoma": [
+      {
+        "pattern": "Liver Qi Stagnation",
+        "points": [
+          {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+          {"code": "PC6", "name": "Neiguan", "action": "Calm"},
+          {"code": "GB34", "name": "Yanglingquan", "action": "Relax"},
+          {"code": "BL18", "name": "Ganshu", "action": "Liver Shu"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Phlegm Congealing",
+        "points": [
+          {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Resolution"},
+          {"code": "LU7", "name": "Lieque", "action": "Open Channel"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Acromegaly": [
+      {
+        "pattern": "Damp-Phlegm Obstruction",
+        "points": [
+          {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Resolution"},
+          {"code": "LI4", "name": "Hegu", "action": "Clear"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Spleen Kidney Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+          {"code": "BL20", "name": "Pishu", "action": "Lift Qi"},
+          {"code": "BL23", "name": "Shenshu", "action": "Tonify"},
+          {"code": "KI3", "name": "Taixi", "action": "Nourish"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Diabetes Insipidus": [
+      {
+        "pattern": "Kidney Yang Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yang"},
+          {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost Origin"},
+          {"code": "KI7", "name": "Fuliu", "action": "Securing Point"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Spleen Kidney Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+          {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+          {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Empty Sella Syndrome": [
+      {
+        "pattern": "Kidney Qi Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+          {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost Origin"},
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Qi and Yin Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Yin"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"},
+          {"code": "CV6", "name": "Qihai", "action": "Strengthen"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Sheehan's Syndrome": [
+      {
+        "pattern": "Blood Loss Deficiency",
+        "points": [
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"},
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+          {"code": "BL20", "name": "Pishu", "action": "Strengthen Spleen"},
+          {"code": "BL17", "name": "Geshu", "action": "Blood Moving"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Kidney Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+          {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+          {"code": "GV4", "name": "Mingmen", "action": "Strengthen"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Postpartum Thyroiditis": [
+      {
+        "pattern": "Yin Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Yin"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"},
+          {"code": "BL13", "name": "Feishu", "action": "Lung Shu"},
+          {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Qi Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+          {"code": "CV6", "name": "Qihai", "action": "Strengthen Origin"},
+          {"code": "BL20", "name": "Pishu", "action": "Strengthen"},
+          {"code": "BL23", "name": "Shenshu", "action": "Support"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Subacute Thyroiditis": [
+      {
+        "pattern": "Wind-Heat Invasion",
+        "points": [
+          {"code": "LI4", "name": "Hegu", "action": "Clear Heat"},
+          {"code": "LI11", "name": "Quchi", "action": "Clear Heat"},
+          {"code": "GB20", "name": "Fengchi", "action": "Clear Wind"},
+          {"code": "GV14", "name": "Dazhui", "action": "Release Exterior"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Heat Toxicity",
+        "points": [
+          {"code": "LI4", "name": "Hegu", "action": "Clear Toxicity"},
+          {"code": "LI11", "name": "Quchi", "action": "Clear Heat"},
+          {"code": "ST44", "name": "Neiting", "action": "Clear Toxicity"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Clear"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Low Libido (Female)": [
+      {
+        "pattern": "Kidney Yin Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+          {"code": "KI6", "name": "Zhaohai", "action": "Clear Empty Heat"},
+          {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Liver Blood Deficiency",
+        "points": [
+          {"code": "BL18", "name": "Ganshu", "action": "Nourish Liver"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"},
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+          {"code": "LR3", "name": "Taichong", "action": "Sooth Liver"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Low Libido (Male)": [
+      {
+        "pattern": "Kidney Yang Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yang"},
+          {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost Origin"},
+          {"code": "GV4", "name": "Mingmen", "action": "Warm Yang"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Kidney Yin Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney Yin"},
+          {"code": "KI6", "name": "Zhaohai", "action": "Clear Empty Heat"},
+          {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Vaginal Discharge": [
+      {
+        "pattern": "Damp-Heat in Lower Jiao",
+        "points": [
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "ST40", "name": "Fenglong", "action": "Clear Heat"},
+          {"code": "CV3", "name": "Zhongji", "action": "Lower Jiao"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Clear"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Spleen Qi Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "BL20", "name": "Pishu", "action": "Lift Qi"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Resolution"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Yeast Infection": [
+      {
+        "pattern": "Damp-Heat in Lower Jiao",
+        "points": [
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "ST40", "name": "Fenglong", "action": "Clear Heat"},
+          {"code": "CV3", "name": "Zhongji", "action": "Lower Jiao"},
+          {"code": "LI4", "name": "Hegu", "action": "Clear Heat"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Spleen Damp Accumulation",
+        "points": [
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+          {"code": "BL20", "name": "Pishu", "action": "Spleen Shu"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Resolution"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Prostatitis": [
+      {
+        "pattern": "Damp-Heat in Lower Jiao",
+        "points": [
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "CV3", "name": "Zhongji", "action": "Lower Jiao Point"},
+          {"code": "BL67", "name": "Zhiyin", "action": "For Reproductive"},
+          {"code": "ST40", "name": "Fenglong", "action": "Clear Heat"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Qi Stagnation",
+        "points": [
+          {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+          {"code": "PC6", "name": "Neiguan", "action": "Calm"},
+          {"code": "CV6", "name": "Qihai", "action": "Regulate Qi"},
+          {"code": "GB34", "name": "Yanglingquan", "action": "Relax"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Benign Prostatic Hyperplasia (BPH)": [
+      {
+        "pattern": "Damp-Phlegm Congealing",
+        "points": [
+          {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "CV3", "name": "Zhongji", "action": "Prostate Point"},
+          {"code": "BL22", "name": "Sanjiaoshu", "action": "Clear Damp"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Kidney Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+          {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost Origin"},
+          {"code": "BL28", "name": "Pangshangshu", "action": "Bladder Shu"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Low Sperm Count": [
+      {
+        "pattern": "Kidney Qi Deficiency",
+        "points": [
+          {"code": "KI3", "name": "Taixi", "action": "Nourish Kidney"},
+          {"code": "BL23", "name": "Shenshu", "action": "Tonify Kidneys"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost Origin"},
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"}
+        ],
+        "moxibustion": true
+      },
+      {
+        "pattern": "Blood Stasis",
+        "points": [
+          {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+          {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+          {"code": "CV6", "name": "Qihai", "action": "Regulate"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Painful Intercourse (Dyspareunia)": [
+      {
+        "pattern": "Blood Stasis in Lower Jiao",
+        "points": [
+          {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+          {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+          {"code": "CV6", "name": "Qihai", "action": "Regulate Blood"},
+          {"code": "GB34", "name": "Yanglingquan", "action": "Relax"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Cold Invasion",
+        "points": [
+          {"code": "CV6", "name": "Qihai", "action": "Warm Channel"},
+          {"code": "ST36", "name": "Zusanli", "action": "Dispel Cold"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"},
+          {"code": "CV3", "name": "Zhongji", "action": "Lower Jiao"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Pelvic Inflammatory Disease": [
+      {
+        "pattern": "Damp-Heat in Lower Jiao",
+        "points": [
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "CV3", "name": "Zhongji", "action": "Lower Jiao Point"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Clear"},
+          {"code": "ST40", "name": "Fenglong", "action": "Clear Heat"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Blood Stasis",
+        "points": [
+          {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+          {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+          {"code": "CV6", "name": "Qihai", "action": "Regulate"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Harmonize"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Cervical Dysplasia": [
+      {
+        "pattern": "Damp-Heat Accumulation",
+        "points": [
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "CV3", "name": "Zhongji", "action": "Lower Jiao"},
+          {"code": "LI4", "name": "Hegu", "action": "Clear Heat"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Clear"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Qi and Blood Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+          {"code": "SP6", "name": "Sanyinjiao", "action": "Nourish Blood"},
+          {"code": "BL20", "name": "Pishu", "action": "Strengthen Spleen"},
+          {"code": "BL17", "name": "Geshu", "action": "Blood Moving"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Chronic Pelvic Pain": [
+      {
+        "pattern": "Blood Stasis",
+        "points": [
+          {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+          {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+          {"code": "CV6", "name": "Qihai", "action": "Regulate Blood"},
+          {"code": "GB34", "name": "Yanglingquan", "action": "Relax"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Liver Qi Stagnation",
+        "points": [
+          {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+          {"code": "PC6", "name": "Neiguan", "action": "Calm"},
+          {"code": "GB34", "name": "Yanglingquan", "action": "Relax"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost"}
+        ],
+        "moxibustion": false
+      }
+    ],
+    "Varicocele": [
+      {
+        "pattern": "Blood Stasis",
+        "points": [
+          {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+          {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+          {"code": "GB34", "name": "Yanglingquan", "action": "Relax"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Qi Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Boost Qi"},
+          {"code": "CV6", "name": "Qihai", "action": "Strengthen Origin"},
+          {"code": "BL23", "name": "Shenshu", "action": "Kidney Shu"},
+          {"code": "KI3", "name": "Taixi", "action": "Nourish"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Hydrocele": [
+      {
+        "pattern": "Damp-Obstruction",
+        "points": [
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "ST40", "name": "Fenglong", "action": "Resolve Phlegm"},
+          {"code": "CV3", "name": "Zhongji", "action": "Lower Jiao"},
+          {"code": "BL22", "name": "Sanjiaoshu", "action": "Clear Damp"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Spleen Qi Deficiency",
+        "points": [
+          {"code": "ST36", "name": "Zusanli", "action": "Strengthen Spleen"},
+          {"code": "SP9", "name": "Yinlingquan", "action": "Drain Dampness"},
+          {"code": "BL20", "name": "Pishu", "action": "Lift Qi"},
+          {"code": "CV12", "name": "Zhongwan", "action": "Resolution"}
+        ],
+        "moxibustion": true
+      }
+    ],
+    "Testicular Pain": [
+      {
+        "pattern": "Liver Qi Stagnation",
+        "points": [
+          {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+          {"code": "PC6", "name": "Neiguan", "action": "Calm"},
+          {"code": "GB34", "name": "Yanglingquan", "action": "Relax"},
+          {"code": "CV6", "name": "Qihai", "action": "Boost"}
+        ],
+        "moxibustion": false
+      },
+      {
+        "pattern": "Blood Stasis",
+        "points": [
+          {"code": "SP10", "name": "Xuehai", "action": "Invigorate Blood"},
+          {"code": "BL17", "name": "Geshu", "action": "Move Blood"},
+          {"code": "LR3", "name": "Taichong", "action": "Move Qi"},
+          {"code": "ST36", "name": "Zusanli", "action": "Boost"}
+        ],
+        "moxibustion": false
+      }
+    ]
+}
